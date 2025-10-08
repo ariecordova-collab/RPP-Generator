@@ -1,0 +1,5 @@
+{
+  "name": "RPP Generator Pro",
+  "description": "An intelligent lesson plan (RPP) generator for Indonesian educators, powered by Gemini. Input key details and receive a comprehensive, Kurikulum Merdeka-compliant lesson plan in seconds.",
+  "requestFramePermissions": []
+}
